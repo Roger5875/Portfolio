@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700;800&family=Chakra+Petch:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: 
+    radial-gradient(ellipse at top left, #1a0b2e 0%, transparent 50%),
+    radial-gradient(ellipse at top right, #16213e 0%, transparent 50%),
+    radial-gradient(ellipse at center, #0f0328 0%, transparent 50%),
+    radial-gradient(ellipse at bottom, #1a0b2e 0%, transparent 50%),
+    linear-gradient(180deg, #0a0118 0%, #1a0b2e 25%, #16213e 50%, #1a0b2e 75%, #0a0118 100%);
+  background-attachment: fixed;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Animated starfield background */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(2px 2px at 20% 30%, white, transparent),
+    radial-gradient(2px 2px at 60% 70%, white, transparent),
+    radial-gradient(1px 1px at 50% 50%, white, transparent),
+    radial-gradient(1px 1px at 80% 10%, white, transparent),
+    radial-gradient(2px 2px at 90% 60%, white, transparent),
+    radial-gradient(1px 1px at 33% 80%, white, transparent),
+    radial-gradient(1px 1px at 15% 90%, white, transparent);
+  background-size: 200% 200%;
+  background-position: 0% 0%;
+  opacity: 0.7;
+  animation: twinkle 8s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Nebula effect overlay */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(ellipse at 30% 20%, rgba(138, 43, 226, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(75, 0, 130, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(186, 85, 211, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+  animation: nebulaPulse 10s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes nebulaPulse {
+  0% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Exo 2", sans-serif !important;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  position: relative;
+  z-index: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: linear-gradient(135deg, #B388FF 0%, #7C4DFF 100%);
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(179, 136, 255, 0.8);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0118;
+  border-left: 1px solid rgba(138, 43, 226, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #B388FF 0%, #7C4DFF 50%, #651FFF 100%);
+  border-radius: 10px;
+  border: 2px solid #0a0118;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #D1C4E9 0%, #B388FF 50%, #7C4DFF 100%);
+  box-shadow: 0 0 10px rgba(179, 136, 255, 0.5);
+}
+
+a {
+  color: #B388FF;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+a:hover {
+  color: #E1BEE7;
+  text-shadow: 0 0 8px rgba(179, 136, 255, 0.5);
+}
+
+/* Smooth gradient text for headings */
+.gradient-text {
+  background: linear-gradient(135deg, #E1BEE7 0%, #B388FF 50%, #7C4DFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow effect for interactive elements */
+.glow-effect {
+  box-shadow: 0 0 20px rgba(179, 136, 255, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+.glow-effect:hover {
+  box-shadow: 0 0 30px rgba(179, 136, 255, 0.5);
+}
