@@ -9,7 +9,6 @@ import Docker from "../../Assets/TechIcons/Docker.svg";
 import SQL from "../../Assets/TechIcons/SQL.svg";
 import Redux from "../../Assets/TechIcons/Redux.svg";
 import MUI from "../../Assets/TechIcons/MUI.svg";
-import Postman from "../../Assets/TechIcons/Postman.svg";
 import Express from "../../Assets/TechIcons/Express.svg";
 import Prisma from "../../Assets/TechIcons/prisma.svg";
 import Axios from "../../Assets/TechIcons/axios.svg";
