@@ -2,7 +2,6 @@ import React from "react";
 import { Col, Row } from "react-bootstrap";
 import chrome from "../../Assets/TechIcons/Google Chrome.svg";
 import vsCode from "../../Assets/TechIcons/vscode.svg";
-import git from "../../Assets/TechIcons/Git.svg";
 import postman from "../../Assets/TechIcons/Postman.svg";
 import githubIcon from "../../Assets/TechIcons/github.svg";
 import windowsIcon from "../../Assets/TechIcons/windows.svg";

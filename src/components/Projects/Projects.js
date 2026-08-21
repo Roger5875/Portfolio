@@ -3,12 +3,12 @@ import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 
-import carbon from "../../Assets/Projects/blog.png";
-import booktale from "../../Assets/Projects/blog.png";
-import dungeon from "../../Assets/Projects/blog.png";
+import carbon from "../../Assets/Projects/carbon.png";
+import booktale from "../../Assets/Projects/book.png";
+import dungeon from "../../Assets/Projects/DM.png";
 import blog from "../../Assets/Projects/blog.png";
-import bloodbank from "../../Assets/Projects/blog.png";
-import arduino from "../../Assets/Projects/blog.png";
+import bloodbank from "../../Assets/Projects/blood.png";
+
 
 function Projects() {
   return (
@@ -33,7 +33,18 @@ function Projects() {
               isBlog={false}
               title="Carbon Tracker"
               description="A web-based platform designed to help small and medium-sized enterprises track, analyze, and manage their carbon emissions. The system provides emission calculations, data management, and insights to help businesses understand and reduce their environmental impact."
-              ghLink="https://github.com/Roger5875"
+              ghLink="https://github.com/Fisherman121/carbon__carbonara/tree/aniruddha-branch"
+            />
+          </Col>
+
+          {/* AI Dungeon Master */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={dungeon}
+              isBlog={false}
+              title="AI Dungeon Master"
+              description="An AI-powered interactive dungeon master application built with Next.js and React. The application uses the Gemini API to dynamically generate immersive game scenarios, characters, events, and responses based on the player's actions."
+              ghLink="https://github.com/Roger5875/AI_DM"
             />
           </Col>
 
@@ -48,16 +59,6 @@ function Projects() {
             />
           </Col>
 
-          {/* AI Dungeon Master */}
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={dungeon}
-              isBlog={false}
-              title="AI Dungeon Master"
-              description="An AI-powered interactive dungeon master application built with Next.js and React. The application uses the Gemini API to dynamically generate immersive game scenarios, characters, events, and responses based on the player's actions."
-              ghLink="https://github.com/Roger5875"
-            />
-          </Col>
 
           {/* Blog Application */}
           <Col md={4} className="project-card">
@@ -77,17 +78,6 @@ function Projects() {
               isBlog={false}
               title="Blood Bank Management System"
               description="A web-based blood bank management system designed to manage blood donors, blood availability, requests, and related records. The system provides an organized platform for managing blood bank operations."
-              ghLink="https://github.com/Roger5875"
-            />
-          </Col>
-
-          {/* Arduino Project */}
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={arduino}
-              isBlog={false}
-              title="Arduino Pipe Cutting Machine"
-              description="An Arduino-based automated pipe cutting machine developed as part of the Jidnyasa exhibition. The system automates the pipe cutting process using sensors, control logic, and an Arduino microcontroller."
               ghLink="https://github.com/Roger5875"
             />
           </Col>
